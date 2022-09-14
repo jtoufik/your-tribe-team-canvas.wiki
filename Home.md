@@ -1,4 +1,4 @@
 # Straw hats - team canvas 
 ***
 
-![image](https://user-images.githubusercontent.com/112856590/189877183-7cc7f6a6-5731-407e-a53a-d3417dc743ab.png)
+![image](https://user-images.githubusercontent.com/112856590/190112078-14a59412-4a9e-4f1b-a089-0f287f3c2438.png)
